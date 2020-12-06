@@ -1,1 +1,1 @@
-See [::when](https://github.com/scravy/jinsi/wiki/::when).
+See [`::when`](https://github.com/scravy/jinsi/wiki/::when).
