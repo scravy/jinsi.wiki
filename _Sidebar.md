@@ -13,11 +13,12 @@
 - [`::call`](/scravy/jinsi/wiki/::call)
 - [`::each`](/scravy/jinsi/wiki/::each)
 - [`::else`](/scravy/jinsi/wiki/::else)
-- [`::format`](/scravy/jinsi/wiki/::format)
 - [`::get`](/scravy/jinsi/wiki/::get)
+- [`::ignore`](/scravy/jinsi/wiki/::ignore)
 - [`::include`](/scravy/jinsi/wiki/::include)
 - [`::let`](/scravy/jinsi/wiki/::let)
 - [`::then`](/scravy/jinsi/wiki/::then)
+- [`::verbatim`](/scravy/jinsi/wiki/::verbatim)
 - [`::when`](/scravy/jinsi/wiki/::when)
 
 **functions**
@@ -30,6 +31,11 @@ _text_
 - [`::camelcase`](/scravy/jinsi/wiki/::camelcase)
 - [`::snakecase`](/scravy/jinsi/wiki/::snakecase)
 - [`::kebabcase`](/scravy/jinsi/wiki/::kebabcase)
+
+_json_
+
+- [`::json_read`](/scravy/jinsi/wiki/::json_read)
+- [`::json_serialize`](/scravy/jinsi/wiki/::json_serialize)
 
 _arithmetic_
 
@@ -56,3 +62,16 @@ _comparison_
 - [`::lte`](/scravy/jinsi/wiki/::lte)
 - [`::gt`](/scravy/jinsi/wiki/::gt)
 - [`::gte`](/scravy/jinsi/wiki/::gte)
+
+_lists + strings_
+
+- [`::concat`](/scravy/jinsi/wiki/::concat)
+- [`::reverse`](/scravy/jinsi/wiki/::reverse)
+- [`::sort`](/scravy/jinsi/wiki/::sort)
+- [`::sort_by`](/scravy/jinsi/wiki/::sort_by)
+
+_objects_
+
+- [`::deepmerge`](/scravy/jinsi/wiki/::deepmerge)
+- [`::merge`](/scravy/jinsi/wiki/::merge)
+- [`::object`](/scravy/jinsi/wiki/::object)
